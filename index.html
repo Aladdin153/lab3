@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>
+            Lab3
+        </title>
+    </head>
+    <body>
+<script>
+let age = prompt("Введите возраст");
+    if(age<18)
+{
+    let result = confirm("Родители разрешили?");
+
+    if(result)
+    {
+        let password = prompt("Введите пароль");
+        
+        alert(password == "Даем добро" ? "Добро пожаловать" : "Пароль неверен");
+
+      /* if(password == "Даем добро")
+        {
+            alert("Добро пожаловать!");
+        }
+        else
+        {
+            alert("Пароль неверен");
+        }*/
+    }
+    else
+    {
+        alert("Доступ запрещен");
+    }
+}
+else
+{
+    alert("Доступ разрешен");
+}
+</script>
+    </body>
+</html>
